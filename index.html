@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patient Dashboard - Nexus</title>
+  <link rel="stylesheet" href="portal.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">Nexus</div>
+      <nav>
+        <ul>
+          <li class="active">🏠 Dashboard</li>
+          <li>📅 Appointments</li>
+          <li>📊 Analytics</li>
+          <li>👨‍⚕️ Doctor</li>
+          <li>📄 Reports</li>
+          <li>❓ Help</li>
+        </ul>
+      </nav>
+      <div class="admin">
+        <img src="alex-suprun-ZHvM3XIOHoE-unsplash.jpg" alt="Admin" />
+        <div>
+          <p class="name">Dr. Sadettin Kupek</p>
+          <span>Super Admin</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <!-- Top Search -->
+      <div class="top-bar">
+        <input type="text" placeholder="Search patients, invoice, appointments etc" />
+        <div class="icons">
+          <span>🔔</span>
+          <span>✉️</span>
+        </div>
+      </div>
+
+      <!-- Overview Section -->
+      <section class="overview">
+        <!-- Performance Card -->
+        <div class="performance card">
+          <h3>Overall Performance</h3>
+          <div class="score">
+            <div class="circle">468</div>
+            <p>Avg Health Score</p>
+            <span class="status">Perfect</span>
+          </div>
+          <p class="desc">Martha Smith is healthier than 95% people</p>
+          <button>Check Full Report</button>
+        </div>
+
+        <!-- Analytics Card -->
+        <div class="analytics card">
+          <div class="header">
+            <h3>Analytics</h3>
+            <select>
+              <option>Weekly</option>
+              <option>Monthly</option>
+            </select>
+          </div>
+          <div class="tabs">
+            <button class="active">Heart Rate</button>
+            <button>Blood Pressure</button>
+            <button>Glucose</button>
+          </div>
+
+          <!-- Bar Chart -->
+          <div class="bar-chart">
+            <div class="bar" style="height: 60%;"><span>Sat</span></div>
+            <div class="bar" style="height: 75%;"><span>Sun</span></div>
+            <div class="bar" style="height: 85%;"><span>Mon</span></div>
+            <div class="bar highlight" style="height: 95%;"><span>Tue</span></div>
+            <div class="bar" style="height: 65%;"><span>Wed</span></div>
+            <div class="bar" style="height: 50%;"><span>Thu</span></div>
+            <div class="bar" style="height: 40%;"><span>Fri</span></div>
+          </div>
+        </div>
+
+        <!-- Profile Card -->
+        <div class="profile card">
+          <img src="alex-suprun-ZHvM3XIOHoE-unsplash.jpg" alt="Profile" class="profile-pic" />
+          <h4>Martha Smith</h4>
+          <p>65 yrs old - Male</p>
+          <p>7246 Woodland Rd. Waukesha, WI</p>
+          <p>📱 +1 310-351-7774</p>
+          <p>Last Appointment: 24 Jan 2024</p>
+        </div>
+      </section>
+
+      <!-- Lab Reports -->
+      <section class="reports card">
+        <h3>Lab Reports</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Test Name</th>
+              <th>Referred By</th>
+              <th>Date</th>
+              <th>Comments</th>
+              <th>Result</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Electrocardiography</td>
+              <td>Dr. Rafiqul Islam</td>
+              <td>28 Jan 2024</td>
+              <td>Good! Take rest</td>
+              <td class="normal">Normal</td>
+            </tr>
+            <tr>
+              <td>Liver Biopsy</td>
+              <td>Dr. Fahim Ahmed</td>
+              <td>12 Jan 2024</td>
+              <td>Waiting for diagram</td>
+              <td class="warning">Hepatitis</td>
+            </tr>
+            <tr>
+              <td>Blood Test</td>
+              <td>Dr. Asad Khan</td>
+              <td>10 Jan 2024</td>
+              <td>As needed</td>
+              <td class="perfect">Perfect</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
